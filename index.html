@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ========== EDIT: SEO / SHARING ==========
+       Replace YOUR CHANNEL NAME and the URL below (your final site address). -->
+  <title>YOUR CHANNEL NAME – Ten pages a day, read slowly for you</title>
+  <meta name="description" content="Public-domain books read aloud in a calm, soothing voice – about 10 pages every day – plus chapter summaries and short self-improvement book lessons.">
+  <meta name="theme-color" content="#faf5ea">
+  <link rel="canonical" href="https://YOUR-SITE-URL/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="YOUR CHANNEL NAME">
+  <meta property="og:description" content="Ten pages a day, read slowly for you.">
+  <meta property="og:url" content="https://YOUR-SITE-URL/">
+  <meta property="og:image" content="https://YOUR-SITE-URL/og-image.jpg"> <!-- EDIT: 1200x630 image -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon placeholder: replace favicon.svg with your own logo -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Apply saved theme before paint to avoid a flash -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top">YOUR CHANNEL NAME</a> <!-- EDIT: channel name -->
+    <nav aria-label="Main">
+      <a href="#videos">Videos</a>
+      <a href="#reading">Reading</a>
+      <a href="#contact">Subscribe</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">
+      <span aria-hidden="true">☾</span>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO -->
+    <section class="hero" id="top">
+      <div class="wrap fade">
+        <p class="eyebrow">Books read aloud · Every evening</p>
+        <h1>YOUR CHANNEL NAME</h1> <!-- EDIT: channel name -->
+        <p class="tagline">Ten pages a day, read slowly for you.</p>
+        <div class="btn-row">
+          <!-- EDIT: your social links -->
+          <a class="btn primary" href="https://www.youtube.com/@YOUR_HANDLE" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+          <a class="btn ghost" href="https://www.instagram.com/YOUR_HANDLE" target="_blank" rel="noopener">Follow on Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap about fade">
+        <!-- EDIT: replace with your photo: <img src="me.jpg" alt="Photo of YOUR NAME" width="320" height="320"> -->
+        <div class="photo" role="img" aria-label="Photo placeholder"><span>Your photo</span></div>
+        <div>
+          <h2>Hello, I'm YOUR NAME</h2> <!-- EDIT: first name -->
+          <p>I love the quiet that comes with a good book. Every day I read about ten pages of a public-domain classic, slowly and calmly, with the pages on screen so you can follow along or simply close your eyes.</p>
+          <p>After each chapter I share a short summary in my own words, and I also explain popular self-improvement books in short videos. I hope my voice helps you unwind, focus, or drift off to sleep.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHAT I DO -->
+    <section class="section alt" id="what">
+      <div class="wrap">
+        <h2 class="center fade">What I do</h2>
+        <div class="cards three">
+          <article class="card fade">
+            <div class="icon" aria-hidden="true">📖</div>
+            <h3>Daily Readings</h3>
+            <p>About 10 pages of a public-domain book, read aloud in a calm voice, with the pages shown on screen.</p>
+          </article>
+          <article class="card fade">
+            <div class="icon" aria-hidden="true">✍️</div>
+            <h3>Chapter Summaries</h3>
+            <p>After every chapter, a short summary in my own words, so you never lose the thread.</p>
+          </article>
+          <article class="card fade">
+            <div class="icon" aria-hidden="true">🌱</div>
+            <h3>Book Lessons</h3>
+            <p>Short videos on popular self-improvement books, explained simply in my own words.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CURRENTLY READING
+         EDIT: data-read = pages read so far, data-total = total pages.
+         The progress bar and "% done" update automatically. -->
+    <section class="section" id="reading">
+      <div class="wrap">
+        <h2 class="center fade">Currently reading</h2>
+        <div class="current card fade" data-read="120" data-total="320">
+          <p class="eyebrow">Now on the channel</p>
+          <h3 class="book-title">Book Title Here</h3> <!-- EDIT: book title -->
+          <p class="muted">by Author Name</p> <!-- EDIT: author -->
+          <div class="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-fill"></div>
+          </div>
+          <p class="progress-text"><span class="read">120</span> of <span class="total">320</span> pages · <span class="pct">38</span>% done</p>
+          <a class="btn primary" href="https://www.youtube.com/watch?v=LATEST_VIDEO_ID" target="_blank" rel="noopener">Watch the latest reading</a> <!-- EDIT: latest video link -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LATEST VIDEOS
+         EDIT: replace each data-video-id with the 11-character ID from the YouTube link
+         (youtube.com/watch?v=THIS_PART). Cards with an unchanged placeholder show a "coming soon" box. -->
+    <section class="section alt" id="videos">
+      <div class="wrap">
+        <h2 class="center fade">Latest videos</h2>
+        <div class="cards videos">
+          <figure class="video fade"><div class="frame" data-video-id="VIDEO_ID_1" data-title="Daily reading"></div><figcaption>Video title 1</figcaption></figure>
+          <figure class="video fade"><div class="frame" data-video-id="VIDEO_ID_2" data-title="Daily reading"></div><figcaption>Video title 2</figcaption></figure>
+          <figure class="video fade"><div class="frame" data-video-id="VIDEO_ID_3" data-title="Chapter summary"></div><figcaption>Video title 3</figcaption></figure>
+          <figure class="video fade"><div class="frame" data-video-id="VIDEO_ID_4" data-title="Chapter summary"></div><figcaption>Video title 4</figcaption></figure>
+          <figure class="video fade"><div class="frame" data-video-id="VIDEO_ID_5" data-title="Book lesson"></div><figcaption>Video title 5</figcaption></figure>
+          <figure class="video fade"><div class="frame" data-video-id="VIDEO_ID_6" data-title="Book lesson"></div><figcaption>Video title 6</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. READING LIST (EDIT titles/authors; copy a <li> to add more) -->
+    <section class="section" id="list">
+      <div class="wrap">
+        <h2 class="center fade">Reading list</h2>
+        <div class="lists">
+          <div class="fade">
+            <h3>Finished</h3>
+            <ul class="books">
+              <li class="card"><strong>Finished Book One</strong><span>Author Name</span></li>
+              <li class="card"><strong>Finished Book Two</strong><span>Author Name</span></li>
+              <li class="card"><strong>Finished Book Three</strong><span>Author Name</span></li>
+            </ul>
+          </div>
+          <div class="fade">
+            <h3>Coming next</h3>
+            <ul class="books">
+              <li class="card"><strong>Next Book One</strong><span>Author Name</span></li>
+              <li class="card"><strong>Next Book Two</strong><span>Author Name</span></li>
+              <li class="card"><strong>Next Book Three</strong><span>Author Name</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. HOW TO LISTEN -->
+    <section class="section alt" id="listen">
+      <div class="wrap narrow center fade">
+        <h2>How to listen</h2>
+        <p class="lead">Listen while you relax, work or fall asleep.</p>
+        <p class="muted">New video every evening at 8 PM IST.</p> <!-- EDIT: schedule -->
+      </div>
+    </section>
+
+    <!-- 8. SUBSCRIBE / CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap narrow center fade">
+        <h2>Subscribe &amp; say hello</h2>
+        <div class="btn-row">
+          <!-- EDIT: links -->
+          <a class="btn primary" href="https://www.youtube.com/@YOUR_HANDLE?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+          <a class="btn ghost" href="https://www.instagram.com/YOUR_HANDLE" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn ghost" href="https://www.facebook.com/YOUR_PAGE" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        <p class="muted">Or write to me: <a href="mailto:you@example.com">you@example.com</a></p> <!-- EDIT: email -->
+
+        <!-- Optional email signup. EDIT: replace YOUR_FORM_ID with your Formspree form ID
+             (see README). Delete this whole <form> if you don't want it. -->
+        <form class="signup" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <label for="email">Get a note when a new book begins</label>
+          <div class="row">
+            <input id="email" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
+            <button class="btn primary" type="submit">Sign up</button>
+          </div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="footer">
+    <div class="wrap center">
+      <p>© <span id="year">2026</span> YOUR CHANNEL NAME. All rights reserved.</p> <!-- EDIT -->
+      <p class="muted small">Full readings are public domain books. Summaries and lessons are in my own words.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
