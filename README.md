@@ -2,7 +2,7 @@
 
 A single-page site: `index.html`, `style.css`, `script.js`, `favicon.svg`. No frameworks, no build step, no backend.
 
-## 1. Personalise it (search for `EDIT` in index.html)
+## 1. Personalise it (search for `EDIT` in index.html) 
 
 | What | Where |
 |---|---|
